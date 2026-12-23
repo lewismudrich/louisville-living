@@ -1,0 +1,96 @@
+1:"$Sreact.fragment"
+3:"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+e:"ViewportBoundary"
+f:I[97367,["$3"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:"$Sreact.suspense"
+15:I[68027,["$3"],"default",1]
+:HL["/louisville-living/_next/static/chunks/37q9a31db-8bn.css","style"]
+:HL["/louisville-living/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","style"]
+2:T513,(function(){
+var K="lou-theme",F=19,U=7,E="lou-theme",r=document.documentElement;
+function slot(){var d=new Date(),h=d.getHours();if(h<U)d.setDate(d.getDate()-1);return d.toDateString()+(h>=U&&h<F?' day':' night')}
+function auto(){var h=new Date().getHours();return h>=F||h<U?'dark':'light'}
+function pick(){var o=null;try{o=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}return o&&o.slot===slot()&&(o.theme==='dark'||o.theme==='light')?o.theme:auto()}
+function apply(){var t=pick();if(r.getAttribute('data-theme')===t)return;r.setAttribute('data-theme',t);r.style.colorScheme=t;
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');
+try{window.dispatchEvent(new Event(E))}catch(e){}}
+window.__louTheme={apply:apply,set:function(t){try{localStorage.setItem(K,JSON.stringify({theme:t,slot:slot()}))}catch(e){}
+if(r.getAttribute('data-theme')!==t){r.setAttribute('data-theme',t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');window.dispatchEvent(new Event(E))}}};
+apply();setInterval(apply,60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)apply()});
+window.addEventListener('pageshow',apply);
+})();7:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],"$Lb","$Lc"],"$Ld"]}],"p":false,"v":null}}]]
+8:[["children",{"s":{"n":"id","t":"d","k":"456576128","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q9"}]]
+6:[["children",{"s":"listing","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","listing","456576128"],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/37q9a31db-8bn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"ZchNNa_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#ffffff"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"min-h-dvh bg-page text-ink","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/37q9a31db-8bn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"MF5gQqQETnzKRUtNxLZI-"}
+16:I[97367,["$3"],"OutletBoundary"]
+7:C
+b:["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/3hd7visf-o8he.js","async":true,"nonce":"$undefined"}]
+c:["$","script","script-1",{"src":"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js","async":true,"nonce":"$undefined"}]
+d:["$","$L16",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]
+18:"/louisville-living/_next/static/chunks/3hd7visf-o8he.js"
+19:"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js"
+1a:I[49701,["$3","$18","$19"],"default"]
+1b:T7bf,Meticulously updated modern 2BR/1BA just steps away from Audubon Park, dining and shopping!
+
+Screening Criteria:
+ Income: Gross monthly income must be at least $3,150 (3x the rent).
+ Credit Score: Minimum 600 required.
+ Rental History: Must have a favorable rental history with no prior evictions.
+ Background Checks: A background check will be conducted.
+
+Utilities & Amenities:
+
+Electric: Covered by tenants.
+
+Water: Billed back to all units and divided equally.
+
+Trash: Included in rent.
+
+Wi-Fi: Community Wi-Fi available as an optional add-on.
+
+Coin Laundry. 
+1413 Nightingale Rd, Louisville, KY 40213
+
+Property Overview:
+Located in the Camp Taylor neighborhood of Louisville, Kentucky, 1413 Nightingale Road is a multi-family property situated on a 9,845 square foot lot.
+
+Nearby Amenities & Attractions:
+
+Hospitals:
+
+Approximately 4 miles from UofL Health Downtown Medical Campus, which includes Jewish Hospital, Heart Hospital, and UofL Hospital.
+
+Restaurants & Dining:
+
+Various dining options are available along Poplar Level Road and in the nearby Highlands neighborhood, known for its diverse food scene.
+
+Highways & Major Roads:
+
+Interstate 264 (Watterson Expressway) and Interstate 65 are easily accessible, making travel convenient throughout Louisville and beyond.
+
+Parks & Green Spaces:
+
+Camp Taylor Memorial Park and Audubon Park are both nearby, providing green spaces for recreation, walking, and outdoor activities.
+
+Hotels & Accommodations:
+
+Several hotels are located within a few miles, particularly in downtown Louisville, offering lodging options for visitors.
+
+Other Venues & Attractions:
+
+The property's proximity to downtown Louisville provides access to cultural attractions, entertainment venues, shopping districts, and sporting events.
+
+Conclusion:
+
+Overall, 1413 Nightingale Road is conveniently located near healthcare facilities, restaurants, major highways, parks, hotels, and city amenities, making it a well-connected and desirable place to live.a:["$","$L1a",null,{"d":{"id":"456576128","title":"Room in Audubon","kind":"room","where":"Audubon","state":"KY","rent":749,"all":789,"elec":40,"sizes":[{"k":"room","p":749,"all":789,"sq":null,"ba":null}],"score":72,"level":1,"worse":50,"shots":0,"newsShots":0,"min":11,"mi":4.7,"lat":38.20666,"lng":-85.71883,"approx":false,"photos":["/photos/456576128/0.webp","/photos/456576128/1.webp","/photos/456576128/2.webp","/photos/456576128/3.webp","/photos/456576128/4.webp","/photos/456576128/5.webp","/photos/456576128/6.webp","/photos/456576128/7.webp","/photos/456576128/8.webp","/photos/456576128/9.webp"],"nPhotos":10,"look":8,"stars":null,"nRev":0,"live":null,"src":["zillow"],"inc":["trash"],"furn":false,"listed":"2026-03-24","program":false,"sus":false,"special":false,"shut":false,"laundry":"on_site","googlePhotos":false,"parts":{"safety":25,"cost":16,"look":14,"residents":7,"drive":10},"off":[],"street":"1413 Nightingale Rd #11359946","city":"Louisville","zip":"40213","hood":"Audubon","links":[{"src":"zillow","url":"https://www.zillow.com/apartments/louisville-ky/1413-nightingale-rd/9FMLwj/"}],"phone":null,"web":null,"desc":"$1b","ai":{"what":"private_room","monthly_rent":749,"only_for":"anyone","scam":"none","scam_why":"","included":["trash"],"electric_heat":"unknown","furnished":false,"laundry":"on_site","ac":"unknown","look":8,"look_words":"Updated kitchen, clean floors","carpet":"no","good":["Updated finishes","Trash included","Coin laundry"],"bad":["Electric not included","Water split among units","Income minimum $3,150"],"summary":"Clean updated room in a multi-family place, but electric and water are extra."},"plans":[],"safety":{"police":true,"city":null,"county":"Jefferson County","n":{"carbreak":2,"assault":2,"drugs":1,"domestic":2,"burglary":2},"pts":12,"worse":50,"level":1,"newsShots":null,"closest":null},"built":null,"renovated":null,"nUnits":null,"adminFee":null,"appFee":null,"specialText":null,"waits":[],"amen":[],"avail":null,"reviews":null},"why":null}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[27201,["$3"],"IconMark"]
+14:[["$","title","0",{"children":"Room in Audubon · $749"}],["$","meta","1",{"name":"description","content":"$$749 rent, about $789 with electric. 11 min to work."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Room in Audubon · $749/mo"}],["$","meta","4",{"property":"og:description","content":"$$749 rent, about $789 with electric. 11 min to work."}],["$","meta","5",{"property":"og:image","content":"https://lewismudrich.github.io/louisville-living/photos/456576128/0.webp"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Room in Audubon · $749/mo"}],["$","meta","8",{"name":"twitter:description","content":"$$749 rent, about $789 with electric. 11 min to work."}],["$","meta","9",{"name":"twitter:image","content":"https://lewismudrich.github.io/louisville-living/photos/456576128/0.webp"}],["$","link","10",{"rel":"icon","href":"/louisville-living/icon.svg?icon.0_815iwvqylhh.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","11",{}]]
+17:null

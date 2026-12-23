@@ -1,0 +1,56 @@
+1:"$Sreact.fragment"
+3:"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+e:"/louisville-living/_next/static/chunks/3hd7visf-o8he.js"
+f:"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js"
+10:I[49701,["$3","$e","$f"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3"],"$18"]
+1a:"$Sreact.suspense"
+:HL["/louisville-living/_next/static/chunks/37q9a31db-8bn.css","style"]
+2:T513,(function(){
+var K="lou-theme",F=19,U=7,E="lou-theme",r=document.documentElement;
+function slot(){var d=new Date(),h=d.getHours();if(h<U)d.setDate(d.getDate()-1);return d.toDateString()+(h>=U&&h<F?' day':' night')}
+function auto(){var h=new Date().getHours();return h>=F||h<U?'dark':'light'}
+function pick(){var o=null;try{o=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}return o&&o.slot===slot()&&(o.theme==='dark'||o.theme==='light')?o.theme:auto()}
+function apply(){var t=pick();if(r.getAttribute('data-theme')===t)return;r.setAttribute('data-theme',t);r.style.colorScheme=t;
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');
+try{window.dispatchEvent(new Event(E))}catch(e){}}
+window.__louTheme={apply:apply,set:function(t){try{localStorage.setItem(K,JSON.stringify({theme:t,slot:slot()}))}catch(e){}
+if(r.getAttribute('data-theme')!==t){r.setAttribute('data-theme',t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');window.dispatchEvent(new Event(E))}}};
+apply();setInterval(apply,60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)apply()});
+window.addEventListener('pageshow',apply);
+})();7:X
+a:X
+a:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"d":{"id":"ac1fvt6d","title":"Crossings at Mill Creek","kind":"complex","where":"Hazelwood","state":"KY","rent":668,"all":798,"elec":130,"sizes":[{"k":"3","p":668,"all":798,"sq":1189,"ba":2}],"score":57,"level":2,"worse":74,"shots":2,"newsShots":0,"min":16,"mi":9.4,"lat":38.17809,"lng":-85.79822,"approx":false,"photos":["/photos/ac1fvt6d/gs.webp"],"nPhotos":1,"look":9,"stars":null,"nRev":0,"live":null,"src":["apartments"],"inc":[],"furn":false,"listed":null,"program":false,"sus":false,"special":false,"shut":false,"laundry":"unknown","googlePhotos":true,"parts":{"safety":11,"cost":16,"look":15,"residents":7,"drive":8},"off":[],"street":"4717-4801 Manslick Rd","city":"Louisville","zip":"40215","hood":"Hazelwood","links":[{"src":"apartments","url":"https://www.apartments.com/crossings-at-mill-creek-louisville-ky/c1fvt6d/"}],"phone":"(502) 822-2231","web":null,"desc":"Crossing at Mill Creek is an affordable apartment community, located in the Hazelwood neighborhood of Louisville, KY. The brand-new complex built in 2023, features 3-stories, 180-units with spacious 1-, 2-, and 3-bedroom living spaces. Residents enjoy the community amenities ranging from a sparkling swimming pool, 24-hour access, playground, clubhouse, and on-site maintenance. The property provides an excellent location near Hazelwood Shopping Center, the University of Louisville, Belknap, and the Louisville International Airport.","ai":{"what":"whole_home","monthly_rent":668,"only_for":"anyone","scam":"none","scam_why":"","included":[],"electric_heat":"unknown","furnished":false,"laundry":"unknown","ac":"unknown","look":9,"look_words":"Brand-new 2023 complex","carpet":"unknown","good":["Brand-new 2023 build","Pool","Playground"],"bad":[],"summary":"Brand-new 3-bedroom apartment in a 2023 complex for $668 a month."},"plans":[],"safety":{"police":true,"city":null,"county":"Jefferson County","n":{"domestic":7,"autotheft":8,"burglary":3,"carbreak":4,"rape":2,"weapon":1,"assault":2,"homicide":1,"drugs":1,"shooting":1,"shots":1},"pts":36,"worse":74,"level":2,"newsShots":null,"closest":{"c":"homicide","ft":2550,"d":"2026-07-12","a":"700 BLOCK GAGEL AVE"}},"built":2024,"renovated":null,"nUnits":"180","adminFee":null,"appFee":null,"specialText":null,"waits":[],"amen":["Laundry Facilities","Property Manager on Site","Maintenance on site","Business Center","Clubhouse","Playground","Pool","Ceiling Fan","Patio/Balcony","Ceiling Fans","Refrigerator","Balcony","Patio"],"avail":null,"reviews":null},"why":null}],["$L11","$L12","$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"ac1fvt6d","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"listing","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/37q9a31db-8bn.css","precedence":"next"}],["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"ZchNNa_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#ffffff"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"min-h-dvh bg-page text-ink","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Crossings at Mill Creek · $668"}],["$","meta","1",{"name":"description","content":"$$668 rent, about $798 with electric. 16 min to work."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Crossings at Mill Creek · $668/mo"}],["$","meta","4",{"property":"og:description","content":"$$668 rent, about $798 with electric. 16 min to work."}],["$","meta","5",{"property":"og:image","content":"https://lewismudrich.github.io/louisville-living/photos/ac1fvt6d/gs.webp"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]}]}],null]}],"$L21"]}],"p":"$@22","v":null,"s":"$7"}},"u":"$@23","b":"MF5gQqQETnzKRUtNxLZI-"}
+24:I[97367,["$3"],"OutletBoundary"]
+26:I[27201,["$3"],"IconMark"]
+:HL["/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","style"]
+11:["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}]
+12:["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/3hd7visf-o8he.js","async":true}]
+13:["$","script","script-1",{"src":"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js","async":true}]
+14:["$","$L24",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+1b:["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","7",{"name":"twitter:title","content":"Crossings at Mill Creek · $668/mo"}]
+1d:["$","meta","8",{"name":"twitter:description","content":"$$668 rent, about $798 with electric. 16 min to work."}]
+1e:["$","meta","9",{"name":"twitter:image","content":"https://lewismudrich.github.io/louisville-living/photos/ac1fvt6d/gs.webp"}]
+1f:["$","link","10",{"rel":"icon","href":"/louisville-living/icon.svg?icon.0_815iwvqylhh.svg","sizes":"any","type":"image/svg+xml"}]
+20:["$","$L26","11",{}]
+21:["$","meta",null,{"name":"next-size-adjust","content":""}]
+7:300
+25:null
+23:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+22:"$undefined"
+15:"$undefined"

@@ -1,0 +1,63 @@
+1:"$Sreact.fragment"
+3:"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+e:"/louisville-living/_next/static/chunks/3hd7visf-o8he.js"
+f:"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js"
+10:I[49701,["$3","$e","$f"],"default"]
+17:"ViewportBoundary"
+18:I[97367,["$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$3"],"$19"]
+1b:"$Sreact.suspense"
+:HL["/louisville-living/_next/static/chunks/37q9a31db-8bn.css","style"]
+2:T513,(function(){
+var K="lou-theme",F=19,U=7,E="lou-theme",r=document.documentElement;
+function slot(){var d=new Date(),h=d.getHours();if(h<U)d.setDate(d.getDate()-1);return d.toDateString()+(h>=U&&h<F?' day':' night')}
+function auto(){var h=new Date().getHours();return h>=F||h<U?'dark':'light'}
+function pick(){var o=null;try{o=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}return o&&o.slot===slot()&&(o.theme==='dark'||o.theme==='light')?o.theme:auto()}
+function apply(){var t=pick();if(r.getAttribute('data-theme')===t)return;r.setAttribute('data-theme',t);r.style.colorScheme=t;
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');
+try{window.dispatchEvent(new Event(E))}catch(e){}}
+window.__louTheme={apply:apply,set:function(t){try{localStorage.setItem(K,JSON.stringify({theme:t,slot:slot()}))}catch(e){}
+if(r.getAttribute('data-theme')!==t){r.setAttribute('data-theme',t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');window.dispatchEvent(new Event(E))}}};
+apply();setInterval(apply,60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)apply()});
+window.addEventListener('pageshow',apply);
+})();7:X
+a:X
+a:C
+11:T49f,Now available! This charming first-floor 2-bedroom, 1-bath apartment offers comfortable living with the convenience of off-street parking. Enjoy a functional layout, easy access with no stairs, and a great location close to shopping, dining, and everyday amenities. Don't miss your chance to make this inviting apartment your next homeschedule a showing today!
+
+Tenant to call LG&E for electric services.
+$100 Flat Fee Utility Charge for Water, Sewer, Gas & Trash
+
+250 non-refundable pet fee and $50 pet rent per pet. 
+
+At Berkshire Hathaway HomeServices Parks & Weisberg Realtors, we strive to provide an experience that is cost-effective and convenient. That's why we provide a Resident Benefits Package (RBP) to address common headaches for our residents and provide must-have services for our renters. This services includes pest control, air filter delivery, credit building and more at a rate of $25.00/month, required with the rental. Residents have the option to personalize some components during onboarding, which may increase or decrease the monthly amount. In addition to RBP, we provide access to liability insurance that meets your needs. More details upon application.d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"d":{"id":"38_14725--85_77619","title":"New Cut Rd, 5452","kind":"complex","where":"Iroquois Park","state":"KY","rent":900,"all":1005,"elec":105,"sizes":[{"k":"2","p":900,"all":1005,"sq":818,"ba":1}],"score":39,"level":2,"worse":77,"shots":0,"newsShots":0,"min":18,"mi":10.5,"lat":38.14725,"lng":-85.77619,"approx":false,"photos":["/photos/38_14725--85_77619/0.webp","/photos/38_14725--85_77619/1.webp","/photos/38_14725--85_77619/2.webp","/photos/38_14725--85_77619/3.webp","/photos/38_14725--85_77619/4.webp","/photos/38_14725--85_77619/5.webp","/photos/38_14725--85_77619/6.webp","/photos/38_14725--85_77619/7.webp","/photos/38_14725--85_77619/8.webp","/photos/38_14725--85_77619/9.webp"],"nPhotos":10,"look":6,"stars":null,"nRev":0,"live":null,"src":["zillow","realtor"],"inc":["water","gas","trash"],"furn":false,"listed":"2026-07-02","program":false,"sus":false,"special":false,"shut":false,"laundry":"unknown","googlePhotos":false,"parts":{"safety":9,"cost":7,"look":9,"residents":7,"drive":7},"off":[],"street":"5452 New Cut Rd","city":"Louisville","zip":"40214","hood":"Iroquois Park","links":[{"src":"zillow","url":"https://www.zillow.com/apartments/louisville-ky/new-cut-rd-5452/CsFJtG/"},{"src":"realtor","url":"https://www.realtor.com/rentals/details/5452-New-Cut-Rd_Louisville_KY_40214_M90120-71156"},{"src":"realtor","url":"https://www.realtor.com/rentals/details/5452-New-Cut-Rd-Apt-7_Louisville_KY_40214_M32286-98037"}],"phone":"(502) 238-2458","web":null,"desc":"$11","ai":{"what":"whole_home","monthly_rent":1025,"only_for":"anyone","scam":"none","scam_why":"","included":["water","gas","trash"],"electric_heat":"unknown","furnished":false,"laundry":"unknown","ac":"unknown","look":6,"look_words":"Clean, plain apartment; updated floors","carpet":"no","good":["Off-street parking","Looks clean","Updated floors"],"bad":["$$25 required monthly RBP","Pet rent extra","Electric not included"],"summary":"Clean 2-bedroom apartment with parking, but true monthly cost is about $1,025 before electric."},"plans":[{"beds":2,"baths":1,"sqft":818,"price":900,"max":900,"from":null,"units":1}],"safety":{"police":true,"city":null,"county":"Jefferson County","n":{"autotheft":7,"carbreak":4,"assault":6,"drugs":6,"weapon":3,"domestic":4,"burglary":3,"rape":1,"robbery":1},"pts":41,"worse":77,"level":2,"newsShots":null,"closest":null},"built":1968,"renovated":null,"nUnits":null,"adminFee":null,"appFee":null,"specialText":null,"waits":[],"amen":[],"avail":null,"reviews":{"name":"5452 New Cut Rd","stars":null,"count":0,"url":"https://maps.google.com/?cid=13423765318678958934&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","read":null,"latest":[]}},"why":null}],["$L12","$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"38_14725--85_77619","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"listing","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/37q9a31db-8bn.css","precedence":"next"}],["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"ZchNNa_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#ffffff"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"min-h-dvh bg-page text-ink","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"New Cut Rd, 5452 · $900"}],["$","meta","1",{"name":"description","content":"$$900 rent, about $1,005 with electric. 18 min to work."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"New Cut Rd, 5452 · $900/mo"}],["$","meta","4",{"property":"og:description","content":"$$900 rent, about $1,005 with electric. 18 min to work."}],["$","meta","5",{"property":"og:image","content":"https://lewismudrich.github.io/louisville-living/photos/38_14725--85_77619/0.webp"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}]}],null]}],"$L22"]}],"p":"$@23","v":null,"s":"$7"}},"u":"$@24","b":"MF5gQqQETnzKRUtNxLZI-"}
+25:I[97367,["$3"],"OutletBoundary"]
+27:I[27201,["$3"],"IconMark"]
+:HL["/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","style"]
+12:["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}]
+13:["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/3hd7visf-o8he.js","async":true}]
+14:["$","script","script-1",{"src":"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js","async":true}]
+15:["$","$L25",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+1c:["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","7",{"name":"twitter:title","content":"New Cut Rd, 5452 · $900/mo"}]
+1e:["$","meta","8",{"name":"twitter:description","content":"$$900 rent, about $1,005 with electric. 18 min to work."}]
+1f:["$","meta","9",{"name":"twitter:image","content":"https://lewismudrich.github.io/louisville-living/photos/38_14725--85_77619/0.webp"}]
+20:["$","link","10",{"rel":"icon","href":"/louisville-living/icon.svg?icon.0_815iwvqylhh.svg","sizes":"any","type":"image/svg+xml"}]
+21:["$","$L27","11",{}]
+22:["$","meta",null,{"name":"next-size-adjust","content":""}]
+7:300
+26:null
+24:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+23:"$undefined"
+16:"$undefined"

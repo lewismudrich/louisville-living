@@ -1,0 +1,57 @@
+1:"$Sreact.fragment"
+3:"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+e:"ViewportBoundary"
+f:I[97367,["$3"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:"$Sreact.suspense"
+15:I[68027,["$3"],"default",1]
+:HL["/louisville-living/_next/static/chunks/37q9a31db-8bn.css","style"]
+:HL["/louisville-living/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","style"]
+2:T513,(function(){
+var K="lou-theme",F=19,U=7,E="lou-theme",r=document.documentElement;
+function slot(){var d=new Date(),h=d.getHours();if(h<U)d.setDate(d.getDate()-1);return d.toDateString()+(h>=U&&h<F?' day':' night')}
+function auto(){var h=new Date().getHours();return h>=F||h<U?'dark':'light'}
+function pick(){var o=null;try{o=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}return o&&o.slot===slot()&&(o.theme==='dark'||o.theme==='light')?o.theme:auto()}
+function apply(){var t=pick();if(r.getAttribute('data-theme')===t)return;r.setAttribute('data-theme',t);r.style.colorScheme=t;
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');
+try{window.dispatchEvent(new Event(E))}catch(e){}}
+window.__louTheme={apply:apply,set:function(t){try{localStorage.setItem(K,JSON.stringify({theme:t,slot:slot()}))}catch(e){}
+if(r.getAttribute('data-theme')!==t){r.setAttribute('data-theme',t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');window.dispatchEvent(new Event(E))}}};
+apply();setInterval(apply,60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)apply()});
+window.addEventListener('pageshow',apply);
+})();7:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],"$Lb","$Lc"],"$Ld"]}],"p":false,"v":null}}]]
+8:[["children",{"s":{"n":"id","t":"d","k":"464632578","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q9"}]]
+6:[["children",{"s":"listing","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","listing","464632578"],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/37q9a31db-8bn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"ZchNNa_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#ffffff"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"min-h-dvh bg-page text-ink","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/37q9a31db-8bn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"MF5gQqQETnzKRUtNxLZI-"}
+16:I[97367,["$3"],"OutletBoundary"]
+7:C
+b:["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/3hd7visf-o8he.js","async":true,"nonce":"$undefined"}]
+c:["$","script","script-1",{"src":"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js","async":true,"nonce":"$undefined"}]
+d:["$","$L16",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]
+18:"/louisville-living/_next/static/chunks/3hd7visf-o8he.js"
+19:"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js"
+1a:I[49701,["$3","$18","$19"],"default"]
+1b:T6e1,Safe, quiet, well maintained, well-insulated and energy efficient, shotgun-style one bedroom apartment in the Saint Joseph/Bradley neighborhood. Non-smoking, sturdy old-school brick construction, single floor duplex, so you don't have the same noise and irritations common to apartment complex living. 
+
+Central heat/air, off-street parking, gas stove, full-size fridge, and washer/dryer hookups in the kitchen. (Hookups only; no laundry machines included in rent). Wall to wall built in book cases and entertainment center in the front room, ample closet and cabinet space in the bedroom, bathroom, and kitchen. Floors mostly carpeted for energy efficiency and minimization of noise, kitchen and bathroom floors are clad in simple, handsome grey quarry tile. Shower is real poured cement and tile, not cheapo fiberglass or sheetmetal. Landscaping in front yard signifcantly screens the afternoon sun during summer months. 
+
+Easy access to I-65 and Eastern Parkway. 
+ University of Louisville easily walkable--entire campus within 1 mile radius
+ 5 minutes drive to Kroger locations on Goss Ave and 2nd Street
+ 6 minutes to downtown hospitals and University of Louisville schools of medicine, nursing, and dentistry
+ 8 minutes to Bardstown Road dining and shopping
+ 8 minutes to Bellarmine University
+ 9 minutes to Nulu dining and shopping district
+ 10 minutes to Standiford Field and UPS global operations
+
+No smoking, no pets, tenant(s) responsible for utilities. Owner operated, conscientiously maintained NOT some shady property management company. This is a laid back, quiet place to live--loud music, loud parties, and bothering the other tenants are not tolerated. $50 application fee per adult tenant application fee pays for credit and background check.a:["$","$L1a",null,{"d":{"id":"464632578","title":"2413 Crittenden Dr #2413","kind":"apartment","where":"Saint Joseph","state":"KY","rent":850,"all":930,"elec":80,"sizes":[{"k":"1","p":850,"all":930,"sq":650,"ba":1}],"score":57,"level":1,"worse":60,"shots":0,"newsShots":0,"min":10,"mi":6.7,"lat":38.21064,"lng":-85.75099,"approx":false,"photos":["/photos/464632578/0.webp","/photos/464632578/1.webp","/photos/464632578/2.webp","/photos/464632578/3.webp","/photos/464632578/4.webp","/photos/464632578/5.webp","/photos/464632578/6.webp","/photos/464632578/7.webp","/photos/464632578/8.webp","/photos/464632578/9.webp"],"nPhotos":10,"look":6,"stars":null,"nRev":0,"live":null,"src":["zillow"],"inc":[],"furn":false,"listed":"2026-08-17","program":false,"sus":false,"special":false,"shut":false,"laundry":"hookups","googlePhotos":false,"parts":{"safety":20,"cost":11,"look":9,"residents":7,"drive":10},"off":[],"street":"2413 Crittenden Dr #2413","city":"Louisville","zip":"40217","hood":"Saint Joseph","links":[{"src":"zillow","url":"https://www.zillow.com/homedetails/2413-Crittenden-Dr-2413-Louisville-KY-40217/464632578_zpid/"}],"phone":null,"web":null,"desc":"$1b","ai":{"what":"whole_home","monthly_rent":850,"only_for":"anyone","scam":"none","scam_why":"","included":[],"electric_heat":"yes","furnished":false,"laundry":"hookups","ac":"yes","look":6,"look_words":"Clean, plain, carpeted, built-in shelves","carpet":"yes","good":["central air","off-street parking","built-in storage"],"bad":["tenant pays utilities","$$50 application fee","no pets"],"summary":"$$850 one-bedroom apartment with central air, off-street parking, hookups only, and no pets or smoking."},"plans":[],"safety":{"police":true,"city":null,"county":"Jefferson County","n":{"carbreak":16,"autotheft":4,"burglary":5,"domestic":2,"assault":2,"weapon":1,"drugs":1},"pts":17,"worse":60,"level":1,"newsShots":null,"closest":null},"built":null,"renovated":null,"nUnits":null,"adminFee":null,"appFee":null,"specialText":null,"waits":[],"amen":[],"avail":null,"reviews":null},"why":null}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[27201,["$3"],"IconMark"]
+14:[["$","title","0",{"children":"2413 Crittenden Dr #2413 · $850"}],["$","meta","1",{"name":"description","content":"$$850 rent, about $930 with electric. 10 min to work."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"2413 Crittenden Dr #2413 · $850/mo"}],["$","meta","4",{"property":"og:description","content":"$$850 rent, about $930 with electric. 10 min to work."}],["$","meta","5",{"property":"og:image","content":"https://lewismudrich.github.io/louisville-living/photos/464632578/0.webp"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"2413 Crittenden Dr #2413 · $850/mo"}],["$","meta","8",{"name":"twitter:description","content":"$$850 rent, about $930 with electric. 10 min to work."}],["$","meta","9",{"name":"twitter:image","content":"https://lewismudrich.github.io/louisville-living/photos/464632578/0.webp"}],["$","link","10",{"rel":"icon","href":"/louisville-living/icon.svg?icon.0_815iwvqylhh.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","11",{}]]
+17:null

@@ -1,0 +1,75 @@
+1:"$Sreact.fragment"
+3:"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+e:"/louisville-living/_next/static/chunks/3hd7visf-o8he.js"
+f:"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js"
+10:I[49701,["$3","$e","$f"],"default"]
+17:"ViewportBoundary"
+18:I[97367,["$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$3"],"$19"]
+1b:"$Sreact.suspense"
+:HL["/louisville-living/_next/static/chunks/37q9a31db-8bn.css","style"]
+2:T513,(function(){
+var K="lou-theme",F=19,U=7,E="lou-theme",r=document.documentElement;
+function slot(){var d=new Date(),h=d.getHours();if(h<U)d.setDate(d.getDate()-1);return d.toDateString()+(h>=U&&h<F?' day':' night')}
+function auto(){var h=new Date().getHours();return h>=F||h<U?'dark':'light'}
+function pick(){var o=null;try{o=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}return o&&o.slot===slot()&&(o.theme==='dark'||o.theme==='light')?o.theme:auto()}
+function apply(){var t=pick();if(r.getAttribute('data-theme')===t)return;r.setAttribute('data-theme',t);r.style.colorScheme=t;
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');
+try{window.dispatchEvent(new Event(E))}catch(e){}}
+window.__louTheme={apply:apply,set:function(t){try{localStorage.setItem(K,JSON.stringify({theme:t,slot:slot()}))}catch(e){}
+if(r.getAttribute('data-theme')!==t){r.setAttribute('data-theme',t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');window.dispatchEvent(new Event(E))}}};
+apply();setInterval(apply,60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)apply()});
+window.addEventListener('pageshow',apply);
+})();7:X
+a:X
+a:C
+11:T471,Welcome to 820 French Street—offering well-positioned apartment living in the heart of Jeffersonville. Each unit features a practical layout with a bright living area, functional kitchen, and comfortably sized bedroom.
+
+These units are currently being renovated and refreshed—secure yours now while availability lasts.
+
+Enjoy being just minutes from local favorites like The Red Yeti, Parlor, Cluckers, Union Restaurant & GameYard, and Gerstle’s Place. Nearby schools include Northaven Elementary, Parkview Middle School, Jeffersonville High School, and Sacred Heart Catholic School.
+
+With quick access to I-65, I-265, Highway 62, and Highway 31, commuting to Louisville and surrounding areas is quick and convenient.
+
+Coming Soon:
+
+New landscaping!
+Updated parking areas!
+Refreshed and updated hallways!!
+
+Professionally managed by Kentuckiana Property Management.
+
+Rental Requirements:
+Tenant to pay for all utilities
+Household income must be at least 3x the monthly rent
+Minimum credit standards apply (no open bankruptcies, foreclosures, or outstanding balances with previous landlords)
+Maximum of 2 pets (no aggressive breeds)d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"d":{"id":"awk2f1sk","title":"Riverside Flats","kind":"complex","where":"Jeffersonville","state":"IN","rent":795,"all":875,"elec":80,"sizes":[{"k":"1","p":795,"all":875,"sq":476,"ba":1}],"score":47,"level":null,"worse":null,"shots":0,"newsShots":0,"min":20,"mi":12.8,"lat":38.28357,"lng":-85.73284,"approx":false,"photos":["/photos/awk2f1sk/g0.webp","/photos/awk2f1sk/g1.webp","/photos/awk2f1sk/g2.webp","/photos/awk2f1sk/g3.webp","/photos/awk2f1sk/g4.webp","/photos/awk2f1sk/g5.webp"],"nPhotos":6,"look":6,"stars":5,"nRev":5,"live":null,"src":["apartments"],"inc":[],"furn":false,"listed":null,"program":false,"sus":false,"special":false,"shut":true,"laundry":"unknown","googlePhotos":true,"parts":{"safety":22,"cost":13,"look":9,"residents":7,"drive":6},"off":[["Nothing open right now, ask when",-10]],"street":"820 French St","city":"Jeffersonville","zip":"47130","hood":null,"links":[{"src":"apartments","url":"https://www.apartments.com/riverside-flats-jeffersonville-in/wk2f1sk/"}],"phone":"(502) 882-0763","web":"https://www.kentuckianapropertymanagement.com/","desc":"$11","ai":{"what":"whole_home","monthly_rent":795,"only_for":"anyone","scam":"none","scam_why":"","included":[],"electric_heat":"unknown","furnished":false,"laundry":"unknown","ac":"unknown","look":6,"look_words":"being renovated and refreshed","carpet":"unknown","good":["near I-65","near Louisville","professionally managed"],"bad":["pay all utilities","income must be 3x rent","credit standards apply"],"summary":"One-bedroom apartment in Jeffersonville for $795, with utilities paid by tenant and standard credit and income requirements."},"plans":[],"safety":{"police":false,"city":"Jeffersonville","county":"Clark County","n":{},"pts":0,"worse":null,"level":null,"newsShots":0,"closest":null},"built":1959,"renovated":null,"nUnits":"24","adminFee":null,"appFee":55,"specialText":null,"waits":[],"amen":["Air Conditioning","Kitchen"],"avail":null,"reviews":{"name":"Riverside Flats","stars":5,"count":5,"url":"https://maps.google.com/?cid=1435896786712130470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","read":{"verdict":"Looks decent based on the tiny set of very recent reviews. No red flags show up, but there are only 5 reviews, so this is thin evidence.","livable":7,"only_for":"anyone","praise":["new owners","clean","quick maintenance","friendly staff"],"complaints":[]},"latest":[{"s":5,"d":"2025-12-08","t":"Riverside flats is looking up was known as 820 french street.. new owners, new management new improvements, they are definitely making chances. Making sure the current tenants are well provided for making the necessary changes. It won't happen over night but it is happening. Issues are addressed on a timely manner. Georgia Childers is great to talk to very pleasant and caring listens to the tenants. So yes it is a great place to live convenient to many local shopping. 5 stars"},{"s":5,"d":"2025-12-06","t":"Great apartment!"},{"s":5,"d":"2025-12-05","t":"Great place to live. Staff is amazing, and the buildings are kept clean. I genuinely have no complaints"},{"s":5,"d":"2025-12-05","t":"This apartment is a great place to live. It’s clean and is comfortable the moment you walk in. The layout is practical and the apartment building is well-maintained."}]}},"why":null}],["$L12","$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"awk2f1sk","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"listing","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/37q9a31db-8bn.css","precedence":"next"}],["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"ZchNNa_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#ffffff"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"min-h-dvh bg-page text-ink","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Riverside Flats · $795"}],["$","meta","1",{"name":"description","content":"$$795 rent, about $875 with electric. 20 min to work."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Riverside Flats · $795/mo"}],["$","meta","4",{"property":"og:description","content":"$$795 rent, about $875 with electric. 20 min to work."}],["$","meta","5",{"property":"og:image","content":"https://lewismudrich.github.io/louisville-living/photos/awk2f1sk/g0.webp"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],"$L1c","$L1d","$L1e","$L1f","$L20"]}]}],null]}],"$L21"]}],"p":"$@22","v":null,"s":"$7"}},"u":"$@23","b":"MF5gQqQETnzKRUtNxLZI-"}
+24:I[97367,["$3"],"OutletBoundary"]
+26:I[27201,["$3"],"IconMark"]
+:HL["/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","style"]
+12:["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}]
+13:["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/3hd7visf-o8he.js","async":true}]
+14:["$","script","script-1",{"src":"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js","async":true}]
+15:["$","$L24",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+1c:["$","meta","7",{"name":"twitter:title","content":"Riverside Flats · $795/mo"}]
+1d:["$","meta","8",{"name":"twitter:description","content":"$$795 rent, about $875 with electric. 20 min to work."}]
+1e:["$","meta","9",{"name":"twitter:image","content":"https://lewismudrich.github.io/louisville-living/photos/awk2f1sk/g0.webp"}]
+1f:["$","link","10",{"rel":"icon","href":"/louisville-living/icon.svg?icon.0_815iwvqylhh.svg","sizes":"any","type":"image/svg+xml"}]
+20:["$","$L26","11",{}]
+21:["$","meta",null,{"name":"next-size-adjust","content":""}]
+7:300
+25:null
+23:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+22:"$undefined"
+16:"$undefined"

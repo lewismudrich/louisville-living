@@ -1,0 +1,53 @@
+1:"$Sreact.fragment"
+3:"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+e:"/louisville-living/_next/static/chunks/3hd7visf-o8he.js"
+f:"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js"
+10:I[49701,["$3","$e","$f"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3"],"$18"]
+1a:"$Sreact.suspense"
+:HL["/louisville-living/_next/static/chunks/37q9a31db-8bn.css","style"]
+2:T513,(function(){
+var K="lou-theme",F=19,U=7,E="lou-theme",r=document.documentElement;
+function slot(){var d=new Date(),h=d.getHours();if(h<U)d.setDate(d.getDate()-1);return d.toDateString()+(h>=U&&h<F?' day':' night')}
+function auto(){var h=new Date().getHours();return h>=F||h<U?'dark':'light'}
+function pick(){var o=null;try{o=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}return o&&o.slot===slot()&&(o.theme==='dark'||o.theme==='light')?o.theme:auto()}
+function apply(){var t=pick();if(r.getAttribute('data-theme')===t)return;r.setAttribute('data-theme',t);r.style.colorScheme=t;
+var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');
+try{window.dispatchEvent(new Event(E))}catch(e){}}
+window.__louTheme={apply:apply,set:function(t){try{localStorage.setItem(K,JSON.stringify({theme:t,slot:slot()}))}catch(e){}
+if(r.getAttribute('data-theme')!==t){r.setAttribute('data-theme',t);r.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#141414':'#ffffff');window.dispatchEvent(new Event(E))}}};
+apply();setInterval(apply,60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)apply()});
+window.addEventListener('pageshow',apply);
+})();7:X
+a:X
+a:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"d":{"id":"ccrTgejdRZYzhmfE1QwZXfA","title":"3700 W Wheatmore Dr","kind":"apartment","where":"Hazelwood","state":"KY","rent":1000,"all":1080,"elec":80,"sizes":[{"k":"1","p":1000,"all":1080,"sq":null,"ba":1}],"score":9,"level":3,"worse":89,"shots":0,"newsShots":0,"min":12,"mi":8.1,"lat":38.1913,"lng":-85.7847,"approx":true,"photos":[],"nPhotos":0,"look":null,"stars":null,"nRev":0,"live":null,"src":["craigslist"],"inc":[],"furn":false,"listed":"2026-11-11","program":false,"sus":false,"special":false,"shut":false,"laundry":null,"googlePhotos":false,"parts":{"safety":4,"cost":3,"look":6,"residents":7,"drive":9},"off":[["Rough block",-15],["No exact address",-5]],"street":"3700 W Wheatmore Dr","city":"Louisville","zip":null,"hood":"Hazelwood","links":[{"src":"craigslist","url":"https://www.craigslist.org/view/d/louisville-senior-housing-at-american/crTgejdRZYzhmfE1QwZXfA"}],"phone":null,"web":null,"desc":"Senior Housing at American Village!\nComfort for your everyday life. A place to enjoy your independence. American Village offers income-based senior apartment living for adults age 62 and older in Louisville, with spacious one-bedroom floor plans.\n\nEnjoy fully equipped kitchens, updated bathrooms, generous closet space, central heat and air, and included utilities. Laundry facilities in each building make daily routines more convenient.\n\nWith shopping, grocery stores, pharmacies, medical offices, and public transportation nearby, American Village keeps everyday essentials close to home. On-site management and 24-hour emergency maintenance provide support when you need it.\n\nContact the leasing office for availability, eligibility requirements, and application details.","ai":null,"plans":[],"safety":{"police":true,"city":null,"county":"Jefferson County","n":{"burglary":16,"domestic":6,"carbreak":15,"autotheft":17,"shots":3,"robbery":5,"weapon":3,"drugs":8,"assault":8},"pts":92,"worse":89,"level":3,"newsShots":null,"closest":null},"built":null,"renovated":null,"nUnits":null,"adminFee":null,"appFee":null,"specialText":null,"waits":[],"amen":[],"avail":null,"reviews":null},"why":null}],["$L11","$L12","$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"id","t":"d","k":"ccrTgejdRZYzhmfE1QwZXfA","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"listing","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/37q9a31db-8bn.css","precedence":"next"}],["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"ZchNNa_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#ffffff"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"min-h-dvh bg-page text-ink","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"3700 W Wheatmore Dr · $1,000"}],["$","meta","1",{"name":"description","content":"$$1,000 rent, about $1,080 with electric. 12 min to work."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"3700 W Wheatmore Dr · $1,000/mo"}],["$","meta","4",{"property":"og:description","content":"$$1,000 rent, about $1,080 with electric. 12 min to work."}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"3700 W Wheatmore Dr · $1,000/mo"}],"$L1b","$L1c","$L1d"]}]}],null]}],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}},"u":"$@20","b":"MF5gQqQETnzKRUtNxLZI-"}
+21:I[97367,["$3"],"OutletBoundary"]
+23:I[27201,["$3"],"IconMark"]
+:HL["/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","style"]
+11:["$","link","0",{"rel":"stylesheet","href":"/louisville-living/_next/static/chunks/2jhwthw-wq2lq.css","precedence":"next"}]
+12:["$","script","script-0",{"src":"/louisville-living/_next/static/chunks/3hd7visf-o8he.js","async":true}]
+13:["$","script","script-1",{"src":"/louisville-living/_next/static/chunks/0t1l76lb75rdn.js","async":true}]
+14:["$","$L21",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+1b:["$","meta","7",{"name":"twitter:description","content":"$$1,000 rent, about $1,080 with electric. 12 min to work."}]
+1c:["$","link","8",{"rel":"icon","href":"/louisville-living/icon.svg?icon.0_815iwvqylhh.svg","sizes":"any","type":"image/svg+xml"}]
+1d:["$","$L23","9",{}]
+1e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+7:300
+22:null
+20:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+1f:"$undefined"
+15:"$undefined"
